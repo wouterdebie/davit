@@ -10,6 +10,8 @@ the same wire path the `container` CLI uses. The CLI binary is never invoked: li
 lifecycle, live stats, log streaming, image pulls, volume/network management, the
 in-terminal shell (`davit exec`), and even launchd service bootstrap all go through the API.
 
+Made by [Wouter de Bie](https://evenflow.nl) at [Levee 9](https://levee9.com).
+
 ## Features
 
 - **Dashboard** — service status with one-click start/stop, resource counts, disk usage with reclaimable-space cleanup menu, live aggregate CPU chart across running containers.
